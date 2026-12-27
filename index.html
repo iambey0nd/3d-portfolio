@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jaimil Shah, 3D product ads</title>
+<meta name="description" content="Short 3D product ads and motion graphics by Jaimil Shah, Mumbai. Made in Blender for Reels, Shorts and paid social.">
+<meta property="og:title" content="Jaimil Shah, 3D product ads">
+<meta property="og:description" content="Short 3D product ads and motion graphics, made in Blender.">
+<meta name="theme-color" content="#0a36b0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--g:#0a36b0;--i:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#000;color:#ededed;font:17px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}h1,h2,h3,p{margin:0}img,video,canvas{display:block;max-width:100%}
+h1{font-size:clamp(40px,5.6vw,76px);line-height:1.02;letter-spacing:-.045em;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.04em;font-weight:600}
+h3{font-size:20px;line-height:1.3;letter-spacing:-.015em;font-weight:600}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.band{padding:clamp(64px,8vw,120px) max(5vw,20px)}.in{max-width:1240px;margin:auto}
+.tint{background:var(--g);color:var(--i);transition:background .5s,color .3s}
+.hero{padding-top:0;padding-bottom:clamp(36px,4vw,56px)}
+nav{display:flex;align-items:center;gap:8px 28px;padding:18px 0;font-size:16px}nav b{margin-right:auto;font-weight:600;letter-spacing:-.02em}nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,6vw,96px);align-items:center}
+.top p{font-size:clamp(18px,1.6vw,21px);max-width:32em;margin:22px 0 30px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;font-weight:500;text-decoration:none;border:1.5px solid currentColor}
+.btn.on{background:var(--i);color:var(--g);border-color:var(--i)}
+.pick{margin-top:clamp(28px,4vw,56px)}.pick span{display:block;margin-bottom:10px;font-size:15px}
+.pick button{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid color-mix(in srgb,currentColor 40%,transparent);font-size:16px}.pick button[aria-pressed=true]{background:var(--i);color:var(--g);border-color:var(--i)}
+.view{justify-self:end;width:min(100%,calc((100svh - 170px)*.6337),430px)}
+.cmp{position:relative;aspect-ratio:640/1010;border-radius:20px;overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:#555;box-shadow:0 30px 70px rgb(0 0 0/.35)}
+.cmp:has(input:focus-visible){outline:3px solid var(--i);outline-offset:4px}
+.cmp canvas{width:100%;height:100%}.cmp video{position:absolute;inset:0;width:2px;height:2px;opacity:.01;pointer-events:none}
+.cmp input{position:absolute;inset:auto 0 0;width:100%;opacity:0;pointer-events:none}
+.cmp i{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.cmp i::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46' fill='none' stroke='%23111' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 16l-7 7 7 7M28 16l7 7-7 7'/%3E%3C/svg%3E");box-shadow:0 2px 12px rgb(0 0 0/.35)}
+.cap{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:12px;font-size:15px}.cap button{min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 60px;margin-bottom:clamp(28px,4vw,52px)}.head p{max-width:30em;color:#b4b4b4}
+.ads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.8vw,24px)}
+.card{display:block;width:100%}.pic{position:relative;display:block;border-radius:14px;overflow:hidden;background:#151515}.pic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.card:hover img{transform:scale(1.03)}
+.ads .pic{aspect-ratio:9/16}.mo .pic{aspect-ratio:16/9}
+.pic::after{content:"";position:absolute;left:14px;bottom:14px;width:48px;height:48px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='%23000'%3E%3Cpath d='M19 15.5v17l14-8.5z'/%3E%3C/svg%3E")}
+.card h3{margin-top:16px}.card p{color:#b4b4b4;font-size:16px;margin-top:4px}.card small{display:block;color:#949494;font-size:15px;margin-top:6px}
+.mo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(12px,1.8vw,24px)}.mo li:first-child{grid-column:1/-1}
+ul,ol{list-style:none;margin:0;padding:0}
+.paper{background:#f4f4f2;color:#111}.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px clamp(20px,3vw,48px)}.steps li{border-top:2px solid #111;padding-top:16px}.steps p{margin-top:8px;color:#444;font-size:16px}
+.paper .head p{color:#444}.end p{font-size:clamp(18px,1.6vw,21px);max-width:34em;margin:20px 0 30px}
+footer{padding:28px max(5vw,20px);font-size:15px;color:#a0a0a0}footer .in{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}footer p{max-width:56em}
+dialog{border:0;padding:0;background:none;color:#fff;max-width:none;max-height:none;margin:auto}dialog::backdrop{background:rgb(0 0 0/.92)}
+dialog video{max-width:94vw;max-height:calc(100svh - 90px);width:auto;border-radius:10px;background:#000}dialog button{display:block;margin:0 0 6px auto;min-height:44px;padding:0 6px;font-weight:500}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr);gap:32px}.view{justify-self:center;width:min(100%,360px)}.ads,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ads{row-gap:32px}}
+@media(max-width:560px){nav{gap:4px 18px}.mo,.steps{grid-template-columns:minmax(0,1fr)}.hero h1{margin-top:8px}.pic::after{left:10px;bottom:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="band tint hero"><div class="in">
+<nav aria-label="Main"><b>Jaimil Shah</b><a href="#ads">Ads</a><a href="#motion">Motion</a><a href="#contact">Contact</a></nav>
+<div class="top">
+<div><h1>3D product ads that never need a photo shoot</h1>
+<p>I build your product in Blender, then animate it into a short vertical ad for Reels, Shorts and paid social.</p>
+<div class="row"><a class="btn on" href="#ads">Watch the ads</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="pick"><span id="pl">Pick a product, then drag to see how it was built</span><div class="row" id="pick" role="group" aria-labelledby="pl"></div></div></div>
+<div class="view"><div class="cmp" id="cmp"><canvas id="cv" width="640" height="1010" role="img" aria-label="Pepsi concept ad, grey Blender view beside the final render"></canvas><video id="cvid" muted loop playsinline preload="auto" tabindex="-1" aria-hidden="true"></video><i id="bar"></i><input id="split" type="range" min="0" max="100" value="50" aria-label="Compare the grey Blender view with the final render"></div>
+<div class="cap"><span>Blender view</span><button id="pause" type="button">Pause</button><span>Final render</span></div></div>
+</div></div></header>
+<main>
+<section class="band" id="ads"><div class="in"><div class="head"><h2>Product ads</h2><p>Four self-initiated concept ads, each about 11 seconds. I wasn't hired by these brands. Tap one to watch with sound.</p></div><ul class="ads" id="al"></ul></div></section>
+<section class="band" id="motion" style="padding-top:0"><div class="in"><div class="head"><h2>Motion graphics</h2><p>Launch films and explainers for software, news and personal brands.</p></div><ul class="mo" id="ml"></ul></div></section>
+<section class="band paper"><div class="in"><div class="head"><h2>How a project runs</h2><p>You approve each stage before I start the next, so nothing in the final ad is a surprise.</p></div>
+<ol class="steps"><li><h3>You send the product</h3><p>Photos from a few angles, the label artwork, and what the ad needs to say.</p></li><li><h3>I show you stills</h3><p>Realistic frames of the product, lighting and colours, before anything moves.</p></li><li><h3>You see the motion</h3><p>A rough grey preview with the timing and camera moves. This is the easiest time to change things.</p></li><li><h3>You get the ad</h3><p>A finished 1080 x 1920 video with sound, ready to post.</p></li></ol></div></section>
+<section class="band tint end" id="contact"><div class="in"><h2>Have a product to launch?</h2><p>I'm a freelancer based in Mumbai, available to agencies and brands. Send me a product photo and I'll tell you how I'd film it.</p><div class="row"><a class="btn on" href="https://www.iambey0nd.dev/contact/">Email me</a><a class="btn" href="https://www.instagram.com/iambey0nd.dev/">Instagram</a><a class="btn" href="https://www.linkedin.com/in/jaimil-shah/">LinkedIn</a></div></div></section>
+</main>
+<footer><div class="in"><p>The ads and the Kindle and Kali Linux films are self-initiated concept work, not affiliated with or endorsed by the brands shown. All trademarks belong to their owners.</p><a href="https://www.iambey0nd.dev/">iambey0nd.dev</a></div></footer>
+<dialog id="dlg" aria-label="Video player"><button id="close" type="button">Close</button><video id="full" controls playsinline></video></dialog>
+<script>
+{
+const $=s=>document.getElementById(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const A=[['pepsi','Pepsi','Crack. Hiss. Repeat.','A can slams into ice, cracks open and spins through fast colour cuts.','#0a36b0','#fff'],
+['ohcha','Oh Cha','Dessert, but make it tea.','A tin of blueberry cheesecake tea tumbles through cheesecake, berries and tea leaves.','#4a35ad','#fff'],
+['nothing','Nothing Ear','Nothing to hide.','Earbuds fly apart to show every part, then snap back together.','#36505c','#fff'],
+['minimalist','Minimalist','One drop. That’s it.','A single drop of serum splashes, and the bottle rises out of it.','#dde3e0','#111']];
+const M=[['launch','iambey0nd.dev launch film','A 3D film announcing my own website.','26 seconds'],['kindle','Kindle Store India','A news explainer on what changes when the store closes.','30 seconds'],['kali','Kali Linux','A software launch film told with type and interface shots.','30 seconds']];
+$('al').innerHTML=A.map(a=>`<li><button class="card" type="button" data-v="${a[0]}" aria-label="Watch the ${a[1]} concept ad"><span class="pic"><img src="media/${a[0]}.jpg" alt="" width="720" height="1280" loading="lazy"></span><h3>${a[1]}</h3><p>${a[3]}</p></button></li>`).join('');
+$('ml').innerHTML=M.map(m=>`<li><button class="card" type="button" data-v="${m[0]}" aria-label="Watch ${m[1]}"><span class="pic"><img src="media/${m[0]}.jpg" alt="" width="1920" height="1080" loading="lazy"></span><h3>${m[1]}</h3><p>${m[2]}</p><small>${m[3]}</small></button></li>`).join('');
+$('pick').innerHTML=A.map(a=>`<button type="button" data-p="${a[0]}">${a[1]}</button>`).join('');
+const v=$('cvid'),c=$('cv').getContext('2d'),img=new Image();let x=.5,touched=calm,want=!calm,live=false,t0=performance.now(),seen=true;
+const draw=()=>{const s=live&&v.readyState>1?v:img.complete&&img.naturalWidth?img:0;if(s){const k=Math.round(x*640);c.drawImage(s,640,0,640,1010,0,0,640,1010);if(k>0)c.drawImage(s,0,0,k,1010,0,0,k,1010)}$('bar').style.left=x*100+'%'};
+const loop=t=>{if(!touched)x=.5+.38*Math.sin((t-t0)/1500);if(seen)draw();requestAnimationFrame(loop)};
+const label=()=>$('pause').textContent=want?'Pause':'Play';
+const go=()=>want&&seen&&!$('dlg').open?v.play().catch(e=>{if(e.name==='NotAllowedError'){want=false;label()}}):v.pause();
+const pick=k=>{const a=A.find(a=>a[0]===k);live=false;img.src=`media/${k}-compare.jpg`;v.src=`media/${k}-compare.mp4`;go();document.documentElement.style.setProperty('--g',a[4]);document.documentElement.style.setProperty('--i',a[5]);document.querySelector('meta[name=theme-color]').content=a[4];$('cv').setAttribute('aria-label',a[1]+' concept ad, grey Blender view beside the final render');for(const b of $('pick').children)b.setAttribute('aria-pressed',b.dataset.p===k)};
+img.onload=draw;v.addEventListener('playing',()=>{live=true});
+$('pick').onclick=e=>{const k=e.target.dataset.p;if(k)pick(k)};
+const set=n=>{touched=true;x=Math.min(1,Math.max(0,n));$('split').value=x*100;draw()};
+const box=$('cmp'),at=e=>{const r=box.getBoundingClientRect();set((e.clientX-r.left)/r.width)};
+box.onpointerdown=e=>{box.setPointerCapture(e.pointerId);at(e)};box.onpointermove=e=>{if(box.hasPointerCapture(e.pointerId))at(e)};
+$('split').oninput=e=>set(e.target.value/100);
+$('pause').onclick=()=>{want=!want;if(!want)touched=true;label();go()};
+const eye=new IntersectionObserver(e=>{seen=e[0].isIntersecting;go()});eye.observe(box);
+const full=$('full'),dlg=$('dlg');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(b){full.src=`media/${b.dataset.v}.mp4`;full.poster=`media/${b.dataset.v}.jpg`;dlg.showModal();go();full.play().catch(()=>{})}});
+$('close').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+dlg.addEventListener('close',()=>{if(!dlg.open){full.pause();full.removeAttribute('src');full.load()}go()});
+label();pick('pepsi');requestAnimationFrame(loop);
+}
+</script>
+</body></html>
